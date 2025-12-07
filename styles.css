@@ -1,0 +1,22 @@
+/* The grid wrapper */
+#container {
+    width: 480px;
+    height: 480px;
+    display: flex;
+    flex-wrap: wrap; 
+    border: 1px solid #5a0ae3;
+    margin-top: 20px;
+    margin-left: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Every grid square */
+.square {
+    border: 1px solid lightgray; 
+    box-sizing: border-box;
+}
+#title{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
